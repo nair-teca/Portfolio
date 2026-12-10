@@ -1,0 +1,39 @@
+.footer {
+  border-top: 1px solid var(--color-border);
+  margin-top: 96px;
+  padding: 56px 0 32px;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.talk {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 40px;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.talk span {
+  color: var(--color-wine);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font-size: 15px;
+}
+
+.copy {
+  margin-top: 32px;
+  margin-bottom: 0;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}

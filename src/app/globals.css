@@ -1,26 +1,389 @@
-@import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Cores principais */
+  --background: #f3eeee;
+  --surface: #ded9d4;
+  --primary: #4b1f0b;
+  --secondary: #75401f;
+  --text: #32170d;
+  --accent: #14515a;
+  --white: #eeebeb;
+  --pink: oklch(40.1% 0.17 325.612);
+
+  /* Tipografia */
+  --font-heading: Georgia, serif;
+  --font-body: Arial, Helvetica, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Botões */
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Imagens */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+
+/* ====================================================
+                      NAVBAR
+==================================================== */
+
+.navbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 45px 5%;
+  gap: 30px;
+}
+
+.logo h1 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-style: italic;
+  color: var(--primary);
+}
+
+.logo p {
+  color: var(--secondary);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  margin-top: 2px;
+  text-shadow: 0 3px 5px #777;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--secondary);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  border: 1px solid var(--secondary);
+  border-radius: 30px;
+  padding: 6px 10px;
+  background: var(--secondary);
+  color: var(--white);
+}
+
+
+
+
+/* ==========================
+   LAYOUT PRINCIPAL
+========================== */
+
+main {
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100vh - 50px);
+  margin: 25px 2.7%;
+  overflow: hidden;
+  border: 1px solid #d0c9c3;
+  background: var(--surface);
+}
+
+
+
+/* ==========================
+   HERO
+========================== */
+
+.hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  min-height: 500px;
+  padding: 35px 5%;
+}
+
+.hero-content {
+  width: 53%;
+  max-width: 720px;
+  margin-top: -15px;
+}
+
+
+.hero-content h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 3.2vw, 3.5rem);
+  color: var(--secondary);
+  margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+  color: var(--primary);
+}
+
+.hero-content h2 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.hero-description {
+  max-width: 580px;
+  font-family: var(--font-heading);
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  line-height: 1.35;
+  color: var(--text);
+}
+
+/* ==========================
+   SOCIAL LINKS
+========================== */
+
+.hero-socials {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.hero-socials a {
+  color: var(--pink);
+  font-size: 28px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.hero-socials a:hover {
+  color: var(--accent);
+  transform: translateY(-4px);
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.btn-cv {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.btn-cv {
+  border: 1px solid var(--secondary);
+  color: var(--secondary);
+  padding: 9px 25px;
+}
+
+.btn-cv:hover {
+  background: var(--secondary);
+  color: var(--white);
+}
+
+
+
+/* ==========================
+   HERO IMAGE
+========================== */
+
+
+.hero-image {
+  position: absolute;
+  width: 43%;
+  height: 100%;
+  top: 0;
+  right: 3%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  max-width: 500px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.04);
+}
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+  position: absolute;
+  z-index: 2;
+  bottom: 7%;
+  right: 10%;
+  width: 40%;
+  text-align: right;
+}
+
+.footer p {
+  color: #ded9d4;
+  font-size: 1rem;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #75401f;
+}
+
+
+
+
+/* ==========================
+   RESPONSIVENESS
+========================== */
+
+@media (max-width: 900px) {
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 5%;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .hero {
+    min-height: 650px;
+  }
+
+  .hero-content {
+    width: 65%;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  main {
+    margin: 10px;
+    min-height: calc(100vh - 20px);
+  }
+
+  main::before {
+    clip-path: polygon(100% 55%, 100% 100%, 0 100%);
+  }
+
+  main::after {
+    clip-path: polygon(
+      100% 55%,
+      100% calc(55% + 2px),
+      0 100%,
+      0 calc(100% - 2px)
+    );
+  }
+
+  .navbar {
+    padding: 25px 6%;
+  }
+
+  .logo h1 {
+    font-size: 2rem;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 0.8rem;
+  }
+
+  .hero {
+    padding: 35px 6%;
+    min-height: 600px;
+    align-items: flex-start;
+  }
+
+  .hero-content {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero-description {
+    font-size: 1.1rem;
+  }
+
+  .hero-socials {
+    gap: 20px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .hero-image {
+    position: relative;
+    width: 85%;
+    height: auto;
+    margin: 20px auto;
+    right: auto;
+  }
+
+  .hero-image img {
+    max-width: 300px;
+  }
+
+  .footer {
+    width: 85%;
+    right: 7%;
+    bottom: 3%;
+  }
 }

@@ -1,0 +1,116 @@
+.header {
+  position: relative;
+  z-index: 10;
+  background: var(--color-bg);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.logo span {
+  color: var(--color-wine);
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.link {
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-text-body);
+}
+
+.link:hover {
+  color: var(--color-wine);
+}
+
+.lang {
+  display: flex;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  overflow: hidden;
+  font-size: 12px;
+}
+
+.langItem,
+.langActive {
+  padding: 8px 12px;
+  font-weight: 600;
+}
+
+.langItem {
+  color: var(--color-text-muted);
+}
+
+.langActive {
+  background: var(--color-wine);
+  color: #ffffff;
+}
+
+.langActive:hover {
+  color: #ffffff;
+}
+
+.menuButton {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-wine);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 760px) {
+  .menuButton {
+    display: inline-flex;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px 24px 24px;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .menuOpen {
+    display: flex;
+  }
+
+  .link {
+    padding: 12px 0;
+    width: 100%;
+  }
+
+  .lang {
+    margin-top: 12px;
+  }
+}
