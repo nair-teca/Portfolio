@@ -1,0 +1,155 @@
+.stage {
+  width: 100%;
+  touch-action: manipulation;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.tilt {
+  transition: transform 0.3s ease-out;
+}
+
+.bob {
+  animation: bob 5s ease-in-out infinite;
+}
+
+.layer {
+  cursor: pointer;
+  transition: transform 0.75s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.edge {
+  transition: stroke 0.3s;
+}
+
+.fade {
+  transition: opacity 0.45s;
+}
+
+.flow {
+  stroke-dasharray: 4 5;
+  animation: dash 1.6s linear infinite;
+}
+
+.spark {
+  transition: transform 0.75s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.halo {
+  animation: halo 2.6s ease-in-out infinite;
+}
+
+.haloLate {
+  animation-delay: 0.9s;
+}
+
+.wave {
+  animation: wave 3.2s ease-in-out infinite;
+  transform-box: view-box;
+  transform-origin: 388px 215px;
+}
+
+.tap {
+  animation: tap 1.8s ease-in-out infinite;
+}
+
+/* chart bars grow when the layers open */
+.bar {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transform: scaleY(0.3);
+  transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.open .bar {
+  transform: scaleY(1);
+}
+
+.mote {
+  opacity: 0;
+  animation: mote 6s linear infinite;
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+
+@keyframes halo {
+  0%,
+  100% {
+    opacity: 0.12;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+}
+
+@keyframes tap {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes mote {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-90px);
+    opacity: 0;
+  }
+}
+
+/* Respect users who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+  .bob,
+  .flow,
+  .halo,
+  .wave,
+  .tap,
+  .mote {
+    animation: none;
+  }
+
+  .layer,
+  .spark,
+  .bar,
+  .tilt {
+    transition: none;
+  }
+}

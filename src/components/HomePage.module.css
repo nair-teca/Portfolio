@@ -86,6 +86,7 @@
 @media (max-width: 760px) {
   .section {
     padding-bottom: 72px;
+    padding-top: 48px;
   }
 
   .title {

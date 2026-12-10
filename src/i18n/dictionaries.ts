@@ -12,16 +12,25 @@ const en = {
   },
   hero: {
     eyebrow: "Business Analyst · Full-stack developer",
-    tagline: "I turn messy processes into clear requirements — and I can build the software too.",
+    tagline: "I turn messy processes into clear requirements - and I can build the software too.",
     ctaCases: "See case studies",
     ctaCv: "View my CV",
     skillsLabel: "Skills",
+    illustration: {
+      title: "A building made of three layers",
+      description: "An isometric building that opens into three layers: a floor plan for the requirements, a flow for the process and screens for the product. A woman stands on top, pointing at an idea.",
+      layers: [
+        { name: "Foundation", text: "the requirements" },
+        { name: "Structure", text: "the process" },
+        { name: "Interface", text: "the product" },
+      ],
+    },
   },
   about: {
     eyebrow: "About",
     title: "From buildings to systems",
     paragraphs: [
-      "I started in architecture: a four-year technical course and six months working in practice, learning to turn a client's needs into a design that works for the people who use it. Along the way I got curious about the software architects rely on, and how it is built. So I switched to Computer Engineering.",
+      "I started in architecture: a four-year technical course in secondary school and six months working in practice, learning to turn a client's needs into a design that works for the people who use it. Along the way I got curious about the software architects rely on, and how it is built. So I switched to Computer Engineering.",
       "Near the end of the degree, I realised that what drew me in was not only writing code. It was everything before it: understanding the problem, asking the right questions and shaping the solution. That's where business analysis comes in, and where I bring both backgrounds together.",
     ],
     timeline: [
@@ -72,8 +81,15 @@ const en = {
     acceptance: "Acceptance criteria",
     screens: "Screens",
   },
+  contact: {
+    label: "Contact",
+    email: "Send me an email",
+    linkedin: "LinkedIn profile (opens in a new tab)",
+    github: "GitHub profile (opens in a new tab)",
+  },
   footer: {
     talk: "Let's talk",
+    intro: "Open to Business Analyst and Functional Analyst opportunities. Happy to chat about a role, a project or a process that needs untangling.",
     rights: "All rights reserved.",
   },
 };
@@ -92,16 +108,25 @@ const pt: Dictionary = {
   },
   hero: {
     eyebrow: "Business Analyst · Programadora full-stack",
-    tagline: "Transformo processos confusos em requisitos claros — e também sei construir o software.",
+    tagline: "Transformo processos confusos em requisitos claros - e também sei construir o software.",
     ctaCases: "Ver estudos de caso",
     ctaCv: "Ver o meu CV",
     skillsLabel: "Competências",
+    illustration: {
+      title: "Um edifício feito de três camadas",
+      description: "Um edifício isométrico que se abre em três camadas: uma planta para os requisitos, um fluxo para o processo e ecrãs para o produto. No topo, uma mulher aponta para uma ideia.",
+      layers: [
+        { name: "Fundação", text: "os requisitos" },
+        { name: "Estrutura", text: "o processo" },
+        { name: "Interface", text: "o produto" },
+      ],
+    },
   },
   about: {
     eyebrow: "Sobre mim",
     title: "Dos edifícios aos sistemas",
     paragraphs: [
-      "Comecei pela arquitetura: quatro anos de curso técnico e seis meses de experiência profissional, a aprender a transformar as necessidades de um cliente num projeto que funciona para quem o usa. Pelo caminho, fiquei curiosa sobre o software em que os arquitetos se apoiam e sobre como é construído. Por isso, mudei para Engenharia Informática.",
+      "Comecei pela arquitetura: quatro anos de curso técnico no ensino secundário e seis meses de experiência profissional, a aprender a transformar as necessidades de um cliente num projeto que funciona para quem o usa. Pelo caminho, fiquei curiosa sobre o software em que os arquitetos se apoiam e sobre como é construído. Por isso, mudei para Engenharia Informática.",
       "Já perto do fim do curso, percebi que o que me atraía não era só escrever código. Era tudo o que vem antes: perceber o problema, fazer as perguntas certas e dar forma à solução. É aí que entra a análise de negócio, e é aí que junto as duas formações.",
     ],
     timeline: [
@@ -152,8 +177,15 @@ const pt: Dictionary = {
     acceptance: "Critérios de aceitação",
     screens: "Ecrãs",
   },
+  contact: {
+    label: "Contacto",
+    email: "Enviar-me um email",
+    linkedin: "Perfil de LinkedIn (abre num novo separador)",
+    github: "Perfil de GitHub (abre num novo separador)",
+  },
   footer: {
     talk: "Vamos falar",
+    intro: "Disponível para oportunidades como Business Analyst ou Functional Analyst. Fala comigo sobre uma vaga, um projeto ou um processo que precise de ser desembaraçado.",
     rights: "Todos os direitos reservados.",
   },
 };

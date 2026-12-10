@@ -1,0 +1,46 @@
+.icons,
+.labeled {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.pill:hover {
+  background: var(--color-chip);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+
+/* icon-only: perfect circles */
+.icons .pill {
+  width: 48px;
+  padding: 0;
+}
+
+/* icon + text */
+.labeled .pill {
+  padding: 0 20px 0 16px;
+  font-size: 15px;
+}

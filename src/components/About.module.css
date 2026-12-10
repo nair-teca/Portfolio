@@ -4,8 +4,19 @@
   gap: 56px;
   padding-top: 56px;
   padding-bottom: 96px;
-  border-top: 1px solid var(--color-border);
+  position: relative;
   scroll-margin-top: 96px;
+}
+
+/* divider aligned with the content, not the container padding */
+.about::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 1px;
+  background: var(--color-border);
 }
 
 .text {
