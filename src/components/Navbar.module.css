@@ -1,7 +1,6 @@
 .header {
   position: relative;
   z-index: 10;
-  background: var(--color-bg);
 }
 
 .nav {
@@ -21,7 +20,7 @@
 }
 
 .logo span {
-  color: var(--color-wine);
+  color: var(--color-accent);
 }
 
 .menu {
@@ -38,7 +37,7 @@
 }
 
 .link:hover {
-  color: var(--color-wine);
+  color: var(--color-accent);
 }
 
 .lang {
@@ -60,12 +59,12 @@
 }
 
 .langActive {
-  background: var(--color-wine);
-  color: #ffffff;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
 }
 
 .langActive:hover {
-  color: #ffffff;
+  color: var(--color-on-accent);
 }
 
 .menuButton {
@@ -75,7 +74,7 @@
   border-radius: 50%;
   border: 1px solid var(--color-border);
   background: var(--color-surface);
-  color: var(--color-wine);
+  color: var(--color-accent);
   align-items: center;
   justify-content: center;
   cursor: pointer;
@@ -97,7 +96,7 @@
     align-items: flex-start;
     gap: 4px;
     padding: 12px 24px 24px;
-    background: var(--color-bg);
+    background: var(--color-menu);
     border-bottom: 1px solid var(--color-border);
   }
 

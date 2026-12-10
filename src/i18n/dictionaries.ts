@@ -16,6 +16,17 @@ const en = {
     ctaCases: "See case studies",
     ctaCv: "View my CV",
   },
+  cases: {
+    title: "Case studies",
+    subtitle: "From problem to working solution",
+    role: "My role:",
+    artefacts: "Artefacts",
+    view: "View case study",
+  },
+  projects: {
+    title: "Personal projects",
+    viewCode: "View code",
+  },
   footer: {
     talk: "Let's talk",
     rights: "All rights reserved.",
@@ -39,6 +50,17 @@ const pt: Dictionary = {
     tagline: "Transformo processos confusos em requisitos claros — e também sei construir o software.",
     ctaCases: "Ver estudos de caso",
     ctaCv: "Ver o meu CV",
+  },
+  cases: {
+    title: "Estudos de caso",
+    subtitle: "Do problema à solução a funcionar",
+    role: "O meu papel:",
+    artefacts: "Artefactos",
+    view: "Ver estudo de caso",
+  },
+  projects: {
+    title: "Projetos pessoais",
+    viewCode: "Ver código",
   },
   footer: {
     talk: "Vamos falar",

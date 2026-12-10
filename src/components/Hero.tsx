@@ -1,44 +1,29 @@
-import Image from "next/image";
+import Link from "next/link";
+import { site } from "@/config/site";
+import { getDictionary, type Locale } from "@/i18n/dictionaries";
+import { localizedHref } from "@/i18n/paths";
+import styles from "./Hero.module.css";
 
-import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { MdEmail } from "react-icons/md";
+type Props = { locale: Locale };
 
-export default function Hero(){
-    return(
-        //section representa uma secção da página
-        <section className="hero" id="home">
-            <div className="hero-content">
+export default function Hero({ locale }: Props) {
+  const t = getDictionary(locale).hero;
 
-                <h1>&#60;Hi, I´m <span>Nair! &#8725;&#62;</span></h1>
-                <h3>Computer Science Graduate</h3>
-                <p className="hero-description">
-                I'm a Computer Science graduate with an interest in software development, cloud computing and emerging technologies.
-                I'm always looking to learn, grow and turn ideas into meaningful
-                digital experiences.
-                </p>
-
-                <div className="hero-socials">
-                    <a href="" target="_blank"><FaGithub /></a>
-                    <a href="" target="_blank"><FaLinkedin /></a>
-                    <a href="" target="_blank"><MdEmail /></a>
-                </div>
-
-                <div className="hero-buttons">
-                    <a href="" className="btn-cv">See my CV</a>
-                </div>
-
-                <div className="hero-image">
-                    <Image
-                        src="/images/developer.png"
-                        alt="Developer working on the computer ilustration"
-                        width={500}
-                        height={450}
-                        preload
-                    />
-                </div>
-
-            </div>
-            
-        </section>
-    );
+  return (
+    <section id="about" className={`container ${styles.hero}`}>
+      <p className="eyebrow">{t.eyebrow}</p>
+      <h1 className={styles.title}>
+        Nair <span>Teca</span>
+      </h1>
+      <p className={styles.tagline}>{t.tagline}</p>
+      <div className={styles.actions}>
+        <Link href={localizedHref(locale, "/#cases")} className="btn btn-primary">
+          {t.ctaCases}
+        </Link>
+        <a href={site.cvPath} className="btn btn-outline" target="_blank" rel="noreferrer">
+          {t.ctaCv}
+        </a>
+      </div>
+    </section>
+  );
 }
