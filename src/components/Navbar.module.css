@@ -1,20 +1,28 @@
+/* Floating bar: sticks to the top with a gap and a rounded border */
 .header {
-  position: relative;
-  z-index: 10;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding-top: 20px;
 }
 
 .nav {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding-top: 24px;
-  padding-bottom: 24px;
+  padding: 10px 12px 10px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: rgba(42, 18, 24, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .logo {
   font-family: var(--font-display);
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 600;
   color: var(--color-text);
 }
@@ -86,18 +94,31 @@
     display: inline-flex;
   }
 
+  .header {
+    padding-top: 14px;
+  }
+
+  .nav {
+    padding: 8px 8px 8px 18px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
   .menu {
     display: none;
     position: absolute;
-    top: 100%;
+    top: calc(100% + 8px);
     left: 0;
     right: 0;
     flex-direction: column;
     align-items: flex-start;
     gap: 4px;
-    padding: 12px 24px 24px;
+    padding: 12px 20px 20px;
     background: var(--color-menu);
-    border-bottom: 1px solid var(--color-border);
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
   }
 
   .menuOpen {

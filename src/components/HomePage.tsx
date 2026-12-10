@@ -1,6 +1,7 @@
 import { caseStudyCards } from "@/content/caseStudies";
 import { projects } from "@/content/projects";
 import { getDictionary, type Locale } from "@/i18n/dictionaries";
+import About from "./About";
 import CaseStudyCard from "./CaseStudyCard";
 import Hero from "./Hero";
 import styles from "./HomePage.module.css";
@@ -13,6 +14,7 @@ export default function HomePage({ locale }: Props) {
   return (
     <>
       <Hero locale={locale} />
+      <About locale={locale} />
 
       <section id="cases" className={`container ${styles.section}`}>
         <div className={styles.heading}>

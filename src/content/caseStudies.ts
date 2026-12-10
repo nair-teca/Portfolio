@@ -35,7 +35,7 @@ export const caseStudyCards: CaseStudyCard[] = [
     },
     description: {
       en: "A digital home for the Gaudium Fidei community in Lisbon: public website, members area and an admin panel that replaces paper-based treasury records.",
-      pt: "Uma casa digital para a comunidade Gaudium Fidei, em Lisboa: site público, área de membros e um painel de administração que substitui os registos de tesouraria em papel.",
+      pt: "Uma platforma digital para a comunidade Gaudium Fidei, em Lisboa: site público, área de membros e um painel de administração que substitui os registos de tesouraria em papel.",
     },
     role: {
       en: "Business analysis, UX/UI design, development",
@@ -52,13 +52,13 @@ export const caseStudyCards: CaseStudyCard[] = [
     images: [
       {
         src: "/images/case-studies/gaudium-home.jpg",
-        alt: { en: "Gaudium Fidei home screen", pt: "Ecrã inicial do Gaudium Fidei" },
+        alt: { en: "Platform home screen", pt: "Ecrã inicial da plataforma CCA" },
         width: 420,
         height: 944,
       },
       {
         src: "/images/case-studies/gaudium-activities.jpg",
-        alt: { en: "Gaudium Fidei activities screen", pt: "Ecrã de atividades do Gaudium Fidei" },
+        alt: { en: "Platform activities screen", pt: "Ecrã de atividades da plataforma CCA" },
         width: 420,
         height: 944,
       },
@@ -68,12 +68,12 @@ export const caseStudyCards: CaseStudyCard[] = [
   {
     slug: "sim-backoffice",
     context: {
-      en: "Internship · CP — Comboios de Portugal · Apr–Aug 2026",
+      en: "Internship · CP — Comboios de Portugal · Apr–Sep 2026",
       pt: "Estágio · CP — Comboios de Portugal · abr–ago 2026",
     },
     title: { en: "SIM Backoffice", pt: "SIM Backoffice" },
     description: {
-      en: "Accessibility data for 400+ train stations lived in one long spreadsheet. I analysed the need and built a platform to manage it, from requirements to deployment.",
+      en: "Accessibility data for 400+ train stations lived in one long spreadsheet. I analysed the needs and built a platform to manage it, from requirements to deployment.",
       pt: "Os dados de acessibilidade de mais de 400 estações estavam numa longa folha de cálculo. Analisei a necessidade e construí uma plataforma para os gerir, dos requisitos ao deploy.",
     },
     role: {

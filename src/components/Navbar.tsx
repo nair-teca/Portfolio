@@ -25,7 +25,8 @@ export default function Navbar({ locale }: Props) {
 
   return (
     <header className={styles.header}>
-      <nav className={`container ${styles.nav}`}>
+      <div className="container">
+      <nav className={styles.nav}>
         <Link href={localizedHref(locale, "/")} className={styles.logo}>
           nairteca<span>.</span>
         </Link>
@@ -75,6 +76,7 @@ export default function Navbar({ locale }: Props) {
           </div>
         </div>
       </nav>
+      </div>
     </header>
   );
 }
