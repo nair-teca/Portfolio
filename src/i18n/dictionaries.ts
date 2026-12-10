@@ -185,7 +185,7 @@ const pt: Dictionary = {
   },
   footer: {
     talk: "Vamos falar",
-    intro: "Disponível para oportunidades como Business Analyst ou Functional Analyst. Fala comigo sobre uma vaga, um projeto ou um processo que precise de ser desembaraçado.",
+    intro: "Disponível para oportunidades como Business Analyst ou Functional Analyst. Fale comigo sobre uma vaga, um projeto ou um processo que precise de ser desembaraçado.",
     rights: "Todos os direitos reservados.",
   },
 };
