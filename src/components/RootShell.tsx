@@ -16,7 +16,7 @@ export default function RootShell({ locale, children }: Props) {
     <html lang={locale} className={`${oswald.variable} ${inter.variable}`}>
       <body>
         <Navbar locale={locale} />
-        <main>{children}</main>
+        <main className="theme-light">{children}</main>
         <Footer locale={locale} />
       </body>
     </html>

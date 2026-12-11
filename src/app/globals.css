@@ -50,6 +50,10 @@ body:has(.theme-light) {
   --color-nav: rgba(255, 255, 255, 0.85);
   --color-bad-bg: rgba(176, 52, 52, 0.08);
   --color-bad-text: #8e2a2a;
+  --ill-label: #2b1a20;
+  --ill-label-muted: #66545a;
+  --ill-label-num: #7a2335;
+  --ill-shadow: #c9a0a9;
 }
 
 /* ---------- Base ---------- */

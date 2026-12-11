@@ -86,14 +86,14 @@ export default function HeroIllustration({ t }: Props) {
 
   const label = (i: number) => (
     <g className={styles.fade} opacity={labelOpacity(i)}>
-      <line x1="470" y1="308" x2="506" y2="308" stroke="#C9A0A9" strokeWidth="0.6" />
-      <text x="514" y="304" fill="#C9A0A9" fontSize="12">
+      <line x1="470" y1="308" x2="506" y2="308" style={{ stroke: "var(--ill-label-num, #C9A0A9)" }} strokeWidth="0.6" />
+      <text x="514" y="304" style={{ fill: "var(--ill-label-num, #C9A0A9)" }} fontSize="12">
         {`0${i + 1}`}
       </text>
-      <text x="536" y="304" fill="#F2E8E4" fontSize="14" fontWeight="500">
+      <text x="536" y="304" style={{ fill: "var(--ill-label, #F2E8E4)" }} fontSize="14" fontWeight="500">
         {t.layers[i].name}
       </text>
-      <text x="536" y="322" fill="#C2AFAA" fontSize="12">
+      <text x="536" y="322" style={{ fill: "var(--ill-label-muted, #C2AFAA)" }} fontSize="12">
         {t.layers[i].text}
       </text>
     </g>
@@ -120,8 +120,8 @@ export default function HeroIllustration({ t }: Props) {
         <g ref={tiltRef} className={styles.tilt}>
           <g className={styles.bob}>
             {/* ground shadow */}
-            <polygon points="300,240 470,338 300,436 130,338" fill="#1E080E" opacity="0.55" />
-            <polygon points="300,260 436,338 300,416 164,338" fill="#1E080E" opacity="0.35" />
+            <polygon points="300,240 470,338 300,436 130,338" style={{ fill: "var(--ill-shadow, #1E080E)" }} opacity="0.55" />
+            <polygon points="300,260 436,338 300,416 164,338" style={{ fill: "var(--ill-shadow, #1E080E)" }} opacity="0.35" />
 
             {/* floating motes */}
             <g fill="#E8C6CD">
