@@ -14,7 +14,7 @@ const en = {
     eyebrow: "Business Analyst · Full-stack developer",
     tagline: "I turn messy processes into clear requirements - and I can build the software too.",
     ctaCases: "See case studies",
-    ctaCv: "View my CV",
+    ctaCv: "See my CV",
     skillsLabel: "Skills",
     illustration: {
       title: "A building made of three layers",
@@ -143,7 +143,7 @@ const pt: Dictionary = {
       {
         when: "2026 → para onde vou",
         title: "Business Analysis",
-        text: "Requisitos e casos de uso na CP; análise para o Gaudium Fidei",
+        text: "Requisitos e casos de uso na CP Comboios de Portugal; análise para o desenvolvimento de uma plataforma para uma comunidade religiosa",
       },
     ],
   },
@@ -185,7 +185,7 @@ const pt: Dictionary = {
   },
   footer: {
     talk: "Vamos falar",
-    intro: "Disponível para oportunidades como Business Analyst ou Functional Analyst. Fale comigo sobre uma vaga, um projeto ou um processo que precise de ser desembaraçado.",
+    intro: "Disponível para oportunidades como Business Analyst ou Functional Analyst. Feliz por falar sobre uma vaga, um projeto ou um processo que precise de ser descomplicado.",
     rights: "Todos os direitos reservados.",
   },
 };

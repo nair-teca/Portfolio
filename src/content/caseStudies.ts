@@ -34,8 +34,8 @@ export const caseStudyCards: CaseStudyCard[] = [
       pt: "Plataforma da Comunidade Católica Angolana",
     },
     description: {
-      en: "A digital home for the Gaudium Fidei community in Lisbon: public website, members area and an admin panel that replaces paper-based treasury records.",
-      pt: "Uma casa digital para a comunidade Gaudium Fidei, em Lisboa: site público, área de membros e um painel de administração que substitui os registos de tesouraria em papel.",
+      en: "A digital home for the Angolan Catholic community in Lisbon: public website, members area and an admin panel that replaces paper-based records.",
+      pt: "Um 'lar' digital para a Comunidade Católica Angolana, em Lisboa: site público, área de membros e um painel de administração que substitui os registos feitos em papel.",
     },
     role: {
       en: "Business analysis, UX/UI design, development",
@@ -67,8 +67,8 @@ export const caseStudyCards: CaseStudyCard[] = [
   {
     slug: "sim-backoffice",
     context: {
-      en: "Internship · CP - Comboios de Portugal · Apr–Aug 2026",
-      pt: "Estágio · CP - Comboios de Portugal · abr–ago 2026",
+      en: "Internship · CP Comboios de Portugal · Apr–Sep 2026",
+      pt: "Estágio · CP Comboios de Portugal · Abr–Set 2026",
     },
     title: { en: "SIM Backoffice", pt: "SIM Backoffice" },
     description: {
