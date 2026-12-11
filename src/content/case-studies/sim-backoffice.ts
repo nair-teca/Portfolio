@@ -18,7 +18,7 @@ export const simBackoffice: CaseStudy = {
   summary: [
     { label: { en: "Problem", pt: "Problema" }, value: { en: "Station accessibility data lived in a 400+ row spreadsheet", pt: "Os dados de acessibilidade estavam numa folha com mais de 400 linhas" } },
     { label: { en: "My role", pt: "O meu papel" }, value: { en: "Functional analysis and full-stack development", pt: "Análise funcional e desenvolvimento full-stack" } },
-    { label: { en: "Duration", pt: "Duração" }, value: { en: "5 months · Apr–Aug 2026", pt: "5 meses · abr–ago 2026" } },
+    { label: { en: "Duration", pt: "Duração" }, value: { en: "Apr–Sep 2026", pt: "abr–set 2026" } },
     { label: { en: "Stack", pt: "Tecnologias" }, value: { en: "Spring Boot, Next.js, SQL Server, Entra ID, GitLab CI/CD", pt: "Spring Boot, Next.js, SQL Server, Entra ID, GitLab CI/CD" } },
     { label: { en: "Outcome", pt: "Resultado" }, value: { en: "Ready for integration by CP's software team; piloted with real stations", pt: "Pronto para integração pela equipa de software da CP; testado com estações reais" } },
   ],
