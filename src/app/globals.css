@@ -17,6 +17,9 @@
   --color-text-body: #e2d4cf;
   --color-text-muted: #c2afaa;
   --color-border: rgba(201, 160, 169, 0.28);
+  --color-nav: rgba(42, 18, 24, 0.72);        /* floating navbar */
+  --color-bad-bg: rgba(214, 92, 92, 0.14);    /* "gap" notes */
+  --color-bad-text: #f5c2c2;
 
   --font-display: "Oswald", sans-serif; /* overwritten by next/font */
   --font-body: "Inter", system-ui, sans-serif;
@@ -25,6 +28,28 @@
   --radius-md: 18px;
   --radius-lg: 24px;
   --container: 1160px;
+}
+
+/* ---------- Light theme: case study pages (long reading) ----------
+   Any page that renders an element with the "theme-light" class switches
+   the whole page, navbar and footer included, to a white background. */
+body:has(.theme-light) {
+  --gradient-page: none;
+  --color-bg: #ffffff;
+  --color-menu: #ffffff;
+  --color-surface: #faf7f5;
+  --color-panel: #f3ebe6;
+  --color-chip: #f6e1e5;
+  --color-accent: #7a2335;
+  --color-accent-hover: #4e1c29;
+  --color-on-accent: #ffffff;
+  --color-text: #2b1a20;
+  --color-text-body: #4a3a3f;
+  --color-text-muted: #66545a;
+  --color-border: rgba(122, 35, 53, 0.18);
+  --color-nav: rgba(255, 255, 255, 0.85);
+  --color-bad-bg: rgba(176, 52, 52, 0.08);
+  --color-bad-text: #8e2a2a;
 }
 
 /* ---------- Base ---------- */

@@ -25,9 +25,15 @@ export default function Hero({ locale }: Props) {
             <Link href={localizedHref(locale, "/#cases")} className="btn btn-primary">
               {t.ctaCases}
             </Link>
-            <a href={site.cvPath} className="btn btn-outline" target="_blank" rel="noreferrer">
-              {t.ctaCv}
-            </a>
+            <div className={`btn btn-outline ${styles.cv}`} role="group" aria-label={t.ctaCv}>
+              <span className={styles.cvLabel}>{t.ctaCv}</span>
+              <a href={site.cv.en} target="_blank" rel="noreferrer" lang="en" className={locale === "en" ? styles.cvActive : ""}>
+                EN
+              </a>
+              <a href={site.cv.pt} target="_blank" rel="noreferrer" lang="pt" className={locale === "pt" ? styles.cvActive : ""}>
+                PT
+              </a>
+            </div>
           </div>
           <span className={styles.divider} aria-hidden="true" />
           <SocialLinks locale={locale} variant="icons" />

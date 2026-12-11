@@ -5,5 +5,6 @@ export const site = {
   email: "nairteca.nt@gmail.com", // e.g. "nair@example.com"
   linkedin: "https://www.linkedin.com/in/nair-teca", // full URL, e.g. "https://www.linkedin.com/in/your-name"
   github: "https://github.com/nair-teca",
-  cvPath: "/cv/Nair_Teca_CV.pdf", // put the PDF in public/cv/
+  // CV per language, in public/cv/
+  cv: { en: "/cv/Nair_Teca_CV_EN.pdf", pt: "/cv/Nair_Teca_CV_PT.pdf" },
 };

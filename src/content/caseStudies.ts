@@ -24,7 +24,7 @@ export type CaseStudyCard = {
 // Short card data for the home page. The full case study content comes in step 3.
 export const caseStudyCards: CaseStudyCard[] = [
   {
-    slug: "gaudium-fidei",
+    slug: "comunidade-catolica-angolana",
     context: {
       en: "Volunteer · Community platform · 2026",
       pt: "Voluntariado · Plataforma comunitária · 2026",
@@ -51,13 +51,13 @@ export const caseStudyCards: CaseStudyCard[] = [
     images: [
       {
         src: "/images/case-studies/gaudium-home.jpg",
-        alt: { en: "Gaudium Fidei home screen", pt: "Ecrã inicial do Gaudium Fidei" },
+        alt: { en: "Community platform home screen", pt: "Ecrã inicial da plataforma da comunidade" },
         width: 420,
         height: 944,
       },
       {
         src: "/images/case-studies/gaudium-activities.jpg",
-        alt: { en: "Gaudium Fidei activities screen", pt: "Ecrã de atividades do Gaudium Fidei" },
+        alt: { en: "Community platform activities screen", pt: "Ecrã de atividades da plataforma da comunidade" },
         width: 420,
         height: 944,
       },
